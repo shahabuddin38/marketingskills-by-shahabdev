@@ -89,7 +89,7 @@ Use the prompt tracker the user has connected. It gives share of voice and citat
 | [Magister](https://magistermarketing.com?ref=marketingskills) | Runs AI visibility checks and citation reports across assistants from its connected workspace |
 | Manual checks | The free fallback: ask three to five buyer questions in ChatGPT, Perplexity, Gemini, and Google AI Overviews; record the order brands are named and the pages cited |
 
-*Disclosure: Magister is built by Corey Haines, who maintains this repository.*
+*Disclosure: Magister is built by Corey Haines, the original author of this library.*
 
 ## Social Posts and Ad Libraries
 

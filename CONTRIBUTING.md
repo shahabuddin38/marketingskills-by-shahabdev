@@ -4,7 +4,7 @@ Thanks for your interest in contributing to Marketing Skills! This guide will he
 
 ## Requesting a Skill
 
-You can also suggest new skills by [opening a skill request](https://github.com/coreyhaines31/marketingskills/issues/new?template=skill-request.yml).
+You can also suggest new skills by [opening a skill request](https://github.com/shahabuddin38/marketingskills-by-shahabdev/issues/new?template=skill-request.yml).
 
 ## Adding a New Skill
 
@@ -81,7 +81,7 @@ The maintainer holds final editorial control and may edit or cut anything for ne
 
 ### Adding an integration guide for your own tool
 
-Makers are welcome to add a neutral guide to [`tools/integrations/`](tools/integrations/). It has to clear the [usefulness bar](tools/PARTNERS.md#toolsintegrations-spec-any-tool-partner-or-not): it lets an agent do the work (endpoints, MCP setup, CLI commands, auth), not sell the tool. Say in your PR that you build or work for the tool. These PRs are reviewed in a monthly batch. A merged guide is listed in the registry; featured placement (the ◆ badge, README and site listing, a launch announcement) comes with the [partner program](https://marketing-skills.com/sponsorship).
+Makers are welcome to add a neutral guide to [`tools/integrations/`](tools/integrations/). It has to clear the [usefulness bar](tools/PARTNERS.md#toolsintegrations-spec-any-tool-partner-or-not): it lets an agent do the work (endpoints, MCP setup, CLI commands, auth), not sell the tool. Say in your PR that you build or work for the tool. These PRs are reviewed in a monthly batch. A merged guide is listed in the registry; featured placement (the ◆ badge, README and site listing, a launch announcement) comes with the [partner program](https://shahabdev.com).
 
 ## Submitting Your Contribution
 
@@ -115,7 +115,7 @@ node scripts/check-hidden-content.mjs
 
 If a hit is legitimate, add an entry to `scripts/hidden-content-allowlist.json` with the `path`, the `rule`, the whole flagged `line` copied from the file (trimmed), and a `reason`, and say why in the PR. Blank runs, NUL bytes and symlinks can't be allowlisted; fix the file instead.
 
-To report a skill or file that looks malicious, open an issue that names the file and line. If you want to review changes before they reach your agent, install from a release tag (`v<x.y.z>`, see [Releases](https://github.com/coreyhaines31/marketingskills/releases)) instead of `main`.
+To report a skill or file that looks malicious, open an issue that names the file and line. If you want to review changes before they reach your agent, install from a release tag (`v<x.y.z>`, see [Releases](https://github.com/shahabuddin38/marketingskills-by-shahabdev/releases)) instead of `main`.
 
 ## Questions?
 

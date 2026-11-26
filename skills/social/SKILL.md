@@ -338,7 +338,7 @@ work:
    scheduling tools (Typefully, Buffer, Post Bridge, Marky, Magister, and others)
    expose drafting and scheduling through an MCP server or an API, so you can
    create and schedule posts directly. Magister is built by this repository's
-   maintainer; say so if you name it. Check the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) for guides.
+   maintainer; say so if you name it. Check the [tools registry](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/REGISTRY.md) for guides.
 2. **Create posts as drafts first** — the user approves before anything is
    scheduled. Never auto-publish without an explicit go-ahead.
 3. **Schedule per the calendar you built** (spacing and platform rules from

@@ -135,11 +135,11 @@ Second batch of tool-table cleanup (#994): twelve skills, patch bump each. The t
 - **MCP columns corrected against the registry's tool index.** **analytics**: Mixpanel, Amplitude, and PostHog have MCP servers. **attribution**: PostHog and Salesforce do; Dub does not. **emails**: Customer.io and Kit do. **sms**: Attentive, Twilio, and Customer.io do, in both tables. **video**: HeyGen's cell uses the same mark as the other tables.
 - **"Best For" column headers are now "Fits"** in the tool tables of **ads**, **analytics**, **attribution**, **emails**, **prospecting**, **sms**, **referrals**, **co-marketing**, **influencer-marketing**, and **churn-prevention**, so the column states fit and doesn't read as a ranking. sms's "Quick picks" is "By situation".
 - **churn-prevention**: an unsourced "34% avg save rate" for one vendor is removed.
-- **cold-email**, **prospecting**: Truelist is marked as built by this repository's maintainer where the skill lists it as a tool.
+- **cold-email**, **prospecting**: Truelist is marked as built by Corey Haines, the original author of this library where the skill lists it as a tool.
 
 ### 2.14.19 (2026-11-19)
 
-Magister is listed as a house tool, with the same short description every other tool gets (#1004). Magister is built by this repository's maintainer, and every mention says so.
+Magister is listed as a house tool, with the same short description every other tool gets (#1004). Magister is built by Corey Haines, the original author of this library, and every mention says so.
 
 - **New guide**: `tools/integrations/magister.md`, checked against Magister's pricing, API, and MCP pages on 2026-11-19. It covers the MCP server (OAuth, read tools by default, opt-in writes, campaigns created paused), the API (AI visibility checks, site and AEO audits, keyword research, async jobs, rate limits), connected platforms, pricing, and when something else fits better.
 - **Registry**: a Tool Index row, a Magister section next to Composio, Cogny, and Glasser, rows in the AEO, Data Aggregation, and Social Media categories, and the MCP list. `tools/PARTNERS.md` names it as a house tool beside Truelist.
@@ -480,7 +480,7 @@ Skill fixes from @rudycelekli. A reviewer recomputed every calculation, and the 
   - **analytics** (2.0.3 → 2.1.0): compute metrics from row-level data, and divide rates only over matching closed windows.
   - **marketing-plan** (1.2.1 → 1.2.2): AARRR stage metrics count only cohorts whose window has closed.
 
-  ad-creative also notes that Magister can run its data-pull step (#567), with a disclosure that Magister is the maintainer's product and alternatives for running the pull yourself.
+  ad-creative also notes that Magister can run its data-pull step (#567), with a disclosure that Magister is Corey Haines's product and alternatives for running the pull yourself.
 - **influencer-marketing** (1.1.2 → 1.2.0) and **social** (2.3.3 → 2.3.4): Telegram channel ads (#785 by @Courier-Britva). The new `references/telegram-channels.md` covers how placements are bought, a seven-check vetting routine based on views per subscriber, and pricing by CPM and deletion window. Contributed by the team behind TGScope, which is disclosed; its benchmarks come from TGScope's own studies and are labeled as directional.
 - **Tools:**
   - **rowbound** guide (#500, closes #498): an open-source, self-hosted alternative to Clay that runs enrichment waterfalls from a Google Sheet, with a CLI and MCP.
@@ -636,7 +636,7 @@ Website platform coverage, prompted by Ploy (◆ Verified Partner, Website & lan
 
 ### 2.11.16 (2026-10-02)
 
-- **OpenAI Codex plugin** (#445 by @darkweb19, closes #295): `.codex-plugin/plugin.json` plus a marketplace at `.agents/plugins/marketplace.json`. Install with `codex plugin marketplace add coreyhaines31/marketingskills`, then `/plugins`, and update with `codex plugin marketplace upgrade`. It uses the Codex compatibility layout OpenAI's plugin creator scaffolds. `scripts/check-versions.mjs` now requires the Codex manifest's version to match the repo version so the two can't drift.
+- **OpenAI Codex plugin** (#445 by @darkweb19, closes #295): `.codex-plugin/plugin.json` plus a marketplace at `.agents/plugins/marketplace.json`. Install with `codex plugin marketplace add shahabuddin38/marketingskills-by-shahabdev`, then `/plugins`, and update with `codex plugin marketplace upgrade`. It uses the Codex compatibility layout OpenAI's plugin creator scaffolds. `scripts/check-versions.mjs` now requires the Codex manifest's version to match the repo version so the two can't drift.
 - **Non-interactive installs** (#339 by @SilviaMogas): the README notes that `/plugin` only works in an interactive Claude Code session, and gives `npx skills` and the `claude plugin marketplace add` / `claude plugin install` CLI commands as alternatives.
 
 ### 2.11.15 (2026-10-02)

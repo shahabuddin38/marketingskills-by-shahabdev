@@ -2,7 +2,7 @@
 
 The single source of truth for how tools and partners work in this repository. If anything elsewhere is ambiguous, this document governs.
 
-- **Public pitch & pricing:** [marketing-skills.com/sponsorship](https://marketing-skills.com/sponsorship)
+- **Public pitch & pricing:** [shahabdev.com](https://shahabdev.com)
 - **Content rules for mentioning any tool:** [CONTRIBUTING.md → Mentioning Tools](../CONTRIBUTING.md#mentioning-tools-the-integrity-rubric)
 - **The tool index itself:** [REGISTRY.md](REGISTRY.md)
 - **The legal terms:** the Partner Agreement, provided to each partner (accepted at checkout)
@@ -41,7 +41,7 @@ A partner integration is the *same* neutral integration guide as any other tool,
 
 ## Tiers (summary)
 
-Full pricing and perks live on the [sponsorship page](https://marketing-skills.com/sponsorship). In brief:
+Full pricing and perks live on the [sponsorship page](https://shahabdev.com). In brief:
 
 | Tier | Price | Billing | Gets |
 |---|---|---|---|
@@ -103,7 +103,7 @@ Plus a ◆ marker in [REGISTRY.md](REGISTRY.md) and an entry in [`../partners.js
 
 **Upkeep.** Guides are checked quarterly. A non-partner guide whose API, docs, or tool has gone away gets an issue and 30 days to fix, then is removed. Partner guides are kept current as part of the agreement.
 
-**Listed vs featured.** A merged neutral guide is *listed*: it lives in `tools/integrations/` and the registry, and agents find it when the job calls for it. *Featured* placement — the ◆ badge, README and site listing, launch announcement, and faster review — comes with the [partner program](https://marketing-skills.com/sponsorship). Makers whose guide is merged are welcome to apply.
+**Listed vs featured.** A merged neutral guide is *listed*: it lives in `tools/integrations/` and the registry, and agents find it when the job calls for it. *Featured* placement — the ◆ badge, README and site listing, launch announcement, and faster review — comes with the [partner program](https://shahabdev.com). Makers whose guide is merged are welcome to apply.
 
 **Format** (match the existing guides, e.g. [`integrations/resend.md`](integrations/resend.md)):
 - `# Tool Name` + a one-line description

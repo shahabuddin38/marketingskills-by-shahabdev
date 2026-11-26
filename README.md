@@ -1,8 +1,10 @@
-# Marketing Skills for AI Agents
+# Marketing Skills for AI Agents — by ShahabDev
 
 A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and growth engineering. Works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the [Agent Skills spec](https://agentskills.io).
 
-Built by [Corey Haines](https://corey.co?ref=marketingskills). Need hands-on help? Check out [Conversion Factory](https://conversionfactory.co?ref=marketingskills) — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to [Swipe Files](https://swipefiles.com?ref=marketingskills). Want to get dangerously good at using AI for marketing? Check out [AI Marketing Training](https://conversionfactory.co/offers/ai-marketing-training?ref=marketingskills). Want an autonomous AI agent that uses these skills to be your CMO? Try [Magister](https://magistermarketing.com?ref=marketingskills).
+Built and maintained by [ShahabDev](https://shahabdev.com). Need hands-on help with marketing, growth, or AI automation? [Get in touch at shahabdev.com](https://shahabdev.com).
+
+Based on the open-source [Marketing Skills](https://github.com/coreyhaines31/marketingskills) library by Corey Haines (MIT).
 
 New to the terminal and coding agents? Check out the companion guide [Coding for Marketers](https://codingformarketers.com?ref=marketingskills).
 
@@ -10,11 +12,11 @@ Want your agent to read your marketing accounts? Follow the [guided tool connect
 
 **Contributions welcome!** Found a way to improve a skill or have a new one to add? [Open a PR](#contributing).
 
-Run into a problem or have a question? [Open an issue](https://github.com/coreyhaines31/marketingskills/issues) — we're happy to help.
+Run into a problem or have a question? [Open an issue](https://github.com/shahabuddin38/marketingskills-by-shahabdev/issues) — we're happy to help.
 
 ## Partners
 
-The library is free and MIT-licensed. [Verified Partners](tools/REGISTRY.md#verified-partners) fund the work — vetted, disclosed tool integrations, listed alongside the neutral options and never influencing what the core skills recommend. The full rules and boundaries are in [tools/PARTNERS.md](tools/PARTNERS.md). [Become a partner →](https://marketing-skills.com/sponsorship)
+The library is free and MIT-licensed. [Verified Partners](tools/REGISTRY.md#verified-partners) fund the work — vetted, disclosed tool integrations, listed alongside the neutral options and never influencing what the core skills recommend. The full rules and boundaries are in [tools/PARTNERS.md](tools/PARTNERS.md). [Become a partner →](https://shahabdev.com)
 
 <!-- PARTNERS:START -->
 > ◆ **[Converly](https://converly.io)** — *Conversion tracking / attribution.* Server-side conversion tracking that fires when someone submits a form, books a meeting, or starts a chat — passing click IDs and identifiers for Enhanced Conversions (Google) and stronger match quality (Meta), across about 100 tools. CLI + MCP so your agent sets it up in minutes. → [Integration guide](tools/integrations/converly.md)
@@ -139,13 +141,13 @@ Use [npx skills](https://github.com/vercel-labs/skills) to install skills direct
 
 ```bash
 # Install all skills
-npx skills add coreyhaines31/marketingskills
+npx skills add shahabuddin38/marketingskills-by-shahabdev
 
 # Install specific skills
-npx skills add coreyhaines31/marketingskills --skill cro copywriting
+npx skills add shahabuddin38/marketingskills-by-shahabdev --skill cro copywriting
 
 # List available skills
-npx skills add coreyhaines31/marketingskills --list
+npx skills add shahabuddin38/marketingskills-by-shahabdev --list
 ```
 
 The CLI detects which agents you have installed and asks where to install. For Claude Code it installs into `.claude/skills/`; universal agents share `.agents/skills/`.
@@ -154,7 +156,7 @@ The CLI detects which agents you have installed and asks where to install. For C
 > If you run the command from **inside** an agent session (e.g., asking Claude Code to install the skills for you), the CLI runs non-interactively and may only install to the universal `.agents/skills/` directory, which Claude Code does not read. Pass the agent explicitly:
 >
 > ```bash
-> npx skills add coreyhaines31/marketingskills -a claude-code
+> npx skills add shahabuddin38/marketingskills-by-shahabdev -a claude-code
 > ```
 
 ### Option 2: Claude Code Plugin
@@ -163,7 +165,7 @@ Install via Claude Code's built-in plugin system:
 
 ```bash
 # Add the marketplace
-/plugin marketplace add coreyhaines31/marketingskills
+/plugin marketplace add shahabuddin38/marketingskills-by-shahabdev
 
 # Install all marketing skills
 /plugin install marketing-skills
@@ -172,7 +174,7 @@ Install via Claude Code's built-in plugin system:
 > **Note:** `/plugin` is only available in an interactive Claude Code CLI session. It is **not** available in Claude Code on the web, GitHub Actions, or other non-interactive/remote environments — in those cases you'll see `/plugin isn't available in this environment`. Use **Option 1 (`npx skills`)** instead, or the equivalent CLI commands:
 >
 > ```bash
-> claude plugin marketplace add coreyhaines31/marketingskills
+> claude plugin marketplace add shahabuddin38/marketingskills-by-shahabdev
 > claude plugin install marketing-skills@marketingskills
 > ```
 
@@ -182,7 +184,7 @@ Install via Codex's plugin system:
 
 ```bash
 # Add the marketplace
-codex plugin marketplace add coreyhaines31/marketingskills
+codex plugin marketplace add shahabuddin38/marketingskills-by-shahabdev
 
 # Then browse and install from inside a Codex session
 /plugins
@@ -195,8 +197,8 @@ Select **marketing-skills** to install all skills. To pick up new releases later
 Clone the entire repo and copy the skills folder:
 
 ```bash
-git clone https://github.com/coreyhaines31/marketingskills.git
-cp -r marketingskills/skills/* .agents/skills/
+git clone https://github.com/shahabuddin38/marketingskills-by-shahabdev.git
+cp -r marketingskills-by-shahabdev/skills/* .agents/skills/
 ```
 
 ### Option 5: Git Submodule
@@ -204,7 +206,7 @@ cp -r marketingskills/skills/* .agents/skills/
 Add as a submodule for easy updates:
 
 ```bash
-git submodule add https://github.com/coreyhaines31/marketingskills.git .agents/marketingskills
+git submodule add https://github.com/shahabuddin38/marketingskills-by-shahabdev.git .agents/marketingskills
 ```
 
 Then reference skills from `.agents/marketingskills/skills/`.
@@ -221,24 +223,24 @@ Use [SkillKit](https://github.com/rohitg00/skillkit) to install skills across mu
 
 ```bash
 # Install all skills
-npx skillkit install coreyhaines31/marketingskills
+npx skillkit install shahabuddin38/marketingskills-by-shahabdev
 
 # Install specific skills
-npx skillkit install coreyhaines31/marketingskills --skill cro copywriting
+npx skillkit install shahabuddin38/marketingskills-by-shahabdev --skill cro copywriting
 
 # List available skills
-npx skillkit install coreyhaines31/marketingskills --list
+npx skillkit install shahabuddin38/marketingskills-by-shahabdev --list
 ```
 
 ### Option 8: Claude Web Skill ZIPs
 
-Download the desired `<name>-claude-web.zip` from [Releases](https://github.com/coreyhaines31/marketingskills/releases/latest), then use **Customize → Skills → + Create skill → Upload a skill** in Claude. Each archive contains one skill. Account permissions and code execution must allow skills.
+Download the desired `<name>-claude-web.zip` from [Releases](https://github.com/shahabuddin38/marketingskills-by-shahabdev/releases/latest), then use **Customize → Skills → + Create skill → Upload a skill** in Claude. Each archive contains one skill. Account permissions and code execution must allow skills.
 
 The web-target archive uses an explicitly reviewed shorter description; its instructions and resources are preserved. The attached web manifest lists any skills whose description still needs review; newly created release notes also summarize omissions. Installing a ZIP does not configure local CLIs, MCP servers, credentials, or related skills. See [release packaging and verification](docs/skill-release-packaging.md) for archive contents, source variants, and unverified client limitations.
 
 ### Option 9: Perplexity Computer Skill ZIPs
 
-Download the desired `<name>-perplexity.zip` from [Releases](https://github.com/coreyhaines31/marketingskills/releases/latest), then in Perplexity Computer use **Plugins → Add custom → Skill → Upload skill**. These archives keep the original skill files with `SKILL.md` at the root, which Perplexity requires; the source and Claude web ZIPs nest the skill in a folder and won't upload there. Installing a ZIP doesn't configure local CLIs, MCP servers, or related skills.
+Download the desired `<name>-perplexity.zip` from [Releases](https://github.com/shahabuddin38/marketingskills-by-shahabdev/releases/latest), then in Perplexity Computer use **Plugins → Add custom → Skill → Upload skill**. These archives keep the original skill files with `SKILL.md` at the root, which Perplexity requires; the source and Claude web ZIPs nest the skill in a folder and won't upload there. Installing a ZIP doesn't configure local CLIs, MCP servers, or related skills.
 
 ## Upgrading from v1.x to v2.0
 
@@ -254,7 +256,7 @@ rm -rf page-cro form-cro \
        signup-flow-cro social-content
 ```
 
-Then reinstall the v2.0 skills via your usual method (e.g., `npx skills add coreyhaines31/marketingskills`).
+Then reinstall the v2.0 skills via your usual method (e.g., `npx skills add shahabuddin38/marketingskills-by-shahabdev`).
 
 ### Migrate the product marketing context file
 

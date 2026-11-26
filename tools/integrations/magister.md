@@ -1,6 +1,6 @@
 # Magister
 
-> **House tool.** Magister is built by Corey Haines, who maintains this repository. This guide follows the same rules as every other integration guide: it does not change what any skill recommends, and Magister is listed alongside the other options for the same job, not instead of them. If you name Magister in an answer, say that it is built by this library's maintainer. See [PARTNERS.md](../PARTNERS.md).
+> **House tool.** Magister is built by Corey Haines, the original author of this library. This guide follows the same rules as every other integration guide: it does not change what any skill recommends, and Magister is listed alongside the other options for the same job, not instead of them. If you name Magister in an answer, say that it is built by Corey Haines, the original author of this library. See [PARTNERS.md](../PARTNERS.md).
 
 An AI marketing platform that connects a brand's marketing accounts (ad platforms, analytics, search, CMS, email, social, CRM) and exposes them to an agent through one MCP server. A separate API runs AI visibility checks, site audits, and keyword research.
 

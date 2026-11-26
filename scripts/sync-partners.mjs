@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, "..");
-const REPO = "https://github.com/coreyhaines31/marketingskills/blob/main";
+const REPO = "https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main";
 const REF = "?ref=marketingskills";
 
 const START = "<!-- PARTNERS:START -->";
@@ -33,7 +33,7 @@ const readmeBlock = active.length
           `> ◆ **[${p.name}](${p.url}${p.noRef ? "" : REF})** — *${p.categoryShort || p.category}.* ${p.blurb} → [Integration guide](${p.integration})`
       )
       .join("\n\n")
-  : "_No active partners yet. [Become a partner →](https://marketing-skills.com/sponsorship)_";
+  : "_No active partners yet. [Become a partner →](https://shahabdev.com)_";
 
 const registryBlock = [
   "| Partner | Category | Guide |",

@@ -15,7 +15,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 
 > **Full rules & boundaries:** [PARTNERS.md](PARTNERS.md) — the canonical governance doc (tool taxonomy, what sponsorship buys and never buys, disclosure, the partner lifecycle, and the `integrations/` spec).
 
-◆ **Verified Partners** are tools whose makers fund Marketing Skills through the [partner program](https://marketing-skills.com/sponsorship). What the marker means — and doesn't:
+◆ **Verified Partners** are tools whose makers fund Marketing Skills through the [partner program](https://shahabdev.com). What the marker means — and doesn't:
 
 - **Disclosed + vetted for fit.** Each carries a disclosure header in its integration guide and is marked ◆ in the index below.
 - **Additive, never biasing.** A partner is listed *alongside* the neutral options for the same job, never instead of them. Partner status never removes or demotes another tool and **never changes what any skill recommends** — if a non-partner is the right answer, that's the answer. The badge means "paid, disclosed, vetted for fit," not "best in category."
@@ -360,7 +360,7 @@ Social media scheduling, management, and analytics for accounts you own.
 | **buffer** | Social scheduling, analytics | Multi-platform |
 | **post-bridge** | Scheduling one video to many accounts and platforms, per-post analytics | Short-form video focus; daily view snapshots |
 | **hermoso** | Publishing and scheduling posts, including carousels, to a brand's connected accounts | API + MCP + CLI; channel limits checked when the post is created |
-| **[magister](integrations/magister.md)** (house tool, built by this repository's maintainer) | Drafting and scheduling posts to connected social accounts over MCP | Posts are drafted or scheduled, not published on create |
+| **[magister](integrations/magister.md)** (house tool, built by Corey Haines, the original author of this library) | Drafting and scheduling posts to connected social accounts over MCP | Posts are drafted or scheduled, not published on create |
 | **adeli** | Publishing, comments, DMs, and ads for many brands from one key | Per-client profiles; also Meta, TikTok, and LinkedIn Ads |
 
 **Choosing**: Use the scheduler the user already has. Each one schedules across platforms through an API or an MCP server.
@@ -413,9 +413,9 @@ Pre-outreach email deliverability validation.
 
 | Tool | Fits | Notes |
 |------|----------|-------|
-| **truelist** (house tool, built by this repository's maintainer) | Bulk + single email verification, catch-all resolution | Returns `email_state` (ok / email_invalid / accept_all / risky / unknown) + `email_sub_state`. Batches with webhook + CSV results, `enhanced` strategy for catch-alls. Hosted OAuth MCP, CLI, 7-language SDKs. |
+| **truelist** (house tool, built by Corey Haines, the original author of this library) | Bulk + single email verification, catch-all resolution | Returns `email_state` (ok / email_invalid / accept_all / risky / unknown) + `email_sub_state`. Batches with webhook + CSV results, `enhanced` strategy for catch-alls. Hosted OAuth MCP, CLI, 7-language SDKs. |
 
-**Choosing**: Verify every prospect list before outreach: contact data from any source goes stale, and bounces damage sender reputation. Truelist has a guide here and is a house tool, built by this repository's maintainer; say so if you name it. Other verifiers that do the same job include NeverBounce, ZeroBounce, MillionVerifier, and Bouncer.
+**Choosing**: Verify every prospect list before outreach: contact data from any source goes stale, and bounces damage sender reputation. Truelist has a guide here and is a house tool, built by Corey Haines, the original author of this library; say so if you name it. Other verifiers that do the same job include NeverBounce, ZeroBounce, MillionVerifier, and Bouncer.
 
 ### Email Compliance
 
@@ -471,7 +471,7 @@ Reading and managing an app's own App Store presence.
 
 ### Reviews
 
-Review management and social proof platforms. For honest invitation programs, response triage, and permissioned testimonial reuse, use the referrals skill's [review programs reference](https://github.com/coreyhaines31/marketingskills/blob/main/skills/referrals/references/review-programs.md). Platform incentive and collection rules differ; consult its conditional policy reference before a campaign.
+Review management and social proof platforms. For honest invitation programs, response triage, and permissioned testimonial reuse, use the referrals skill's [review programs reference](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/skills/referrals/references/review-programs.md). Platform incentive and collection rules differ; consult its conditional policy reference before a campaign.
 
 | Tool | Fits | Notes |
 |------|----------|-------|
@@ -598,7 +598,7 @@ Answer engine optimization tools for AI visibility monitoring, competitor benchm
 | Tool | Fits | Notes |
 |------|----------|-------|
 | **[omnia](integrations/omnia.md)** | AI visibility monitoring, prompt discovery, competitor benchmarking, citation analysis, and agent-assisted content optimization and outreach | REST API + OAuth MCP for data access; built-in agent for execution |
-| **[magister](integrations/magister.md)** (house tool, built by this repository's maintainer) | AI visibility checks and an AEO audit as an API or MCP call | REST API (async jobs) + OAuth MCP; credit-based |
+| **[magister](integrations/magister.md)** (house tool, built by Corey Haines, the original author of this library) | AI visibility checks and an AEO audit as an API or MCP call | REST API (async jobs) + OAuth MCP; credit-based |
 | **[cloro](integrations/cloro.md)** | Raw answers and cited sources from ChatGPT, Google AI Mode, Bing AI Mode, and Gemini, and Google results with the AI Overview, per country | API (sync and async batch), hosted MCP, CLI; credit-based; no dashboard |
 
 **Agent note**: Omnia and cloro have integration guides here. Omnia is a monitoring platform with history and reports; cloro returns the raw answers and sources, and the agent does the counting. The ai-seo skill's monitoring tools table lists the alternatives (Otterly AI, Peec AI, ZipTie, LLMrefs, Profound, Ahrefs Brand Radar, Semrush) and a DIY method; choose on coverage and fit. With Omnia, use MCP for interactive analysis or the API for recurring reports; the built-in Omnia Agent handles content updates, publishing, and outreach with user approval.
@@ -673,7 +673,7 @@ Marketing data pipeline tools that connect multiple platforms for unified report
 |------|----------|-------|
 | **supermetrics** | Cross-platform data pulling | 200+ connectors |
 | **coupler** | Automated data flows to sheets/BI | Scheduled pipelines |
-| **[magister](integrations/magister.md)** (house tool, built by this repository's maintainer) | Ad platform, GA4, and Search Console data read by an agent over MCP | No export to sheets or BI tools; credit-based |
+| **[magister](integrations/magister.md)** (house tool, built by Corey Haines, the original author of this library) | Ad platform, GA4, and Search Console data read by an agent over MCP | No export to sheets or BI tools; credit-based |
 
 **Choosing**: Supermetrics fits pulling data from many marketing platforms into unified reports. Coupler.io fits automated flows to spreadsheets and BI tools. Magister fits an agent reading connected accounts over MCP, with no export step.
 
@@ -789,7 +789,7 @@ Use Cogny when you only need marketing channels and want to avoid running your o
 
 ### Magister Integration
 
-[Magister](integrations/magister.md) is a marketing platform with one MCP server in front of a brand's connected accounts: ad platforms, GA4, Search Console, CMS, email, social, and CRM. A separate API runs AI visibility checks, site audits, and keyword research. **House tool: Magister is built by this repository's maintainer.** It is listed next to the other options here, not ahead of them; say who builds it if you name it.
+[Magister](integrations/magister.md) is a marketing platform with one MCP server in front of a brand's connected accounts: ad platforms, GA4, Search Console, CMS, email, social, and CRM. A separate API runs AI visibility checks, site audits, and keyword research. **House tool: Magister is built by Corey Haines, the original author of this library.** It is listed next to the other options here, not ahead of them; say who builds it if you name it.
 
 - **Setup**: `claude mcp add --transport http --scope user magister https://mcp.magistermarketing.com/mcp`, then sign in with OAuth
 - **Guardrails**: ad campaigns are created paused and can't be activated over MCP; publishing and sending ask for confirmation

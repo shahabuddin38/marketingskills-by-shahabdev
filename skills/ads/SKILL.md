@@ -453,18 +453,18 @@ Before auditing a live account, grading account health, quoting benchmarks, or r
 
 ## Tool Integrations
 
-For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md). Key advertising platforms:
+For implementation, see the [tools registry](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/REGISTRY.md). Key advertising platforms:
 
 | Platform | Fits | MCP | Guide |
 |----------|----------|:---:|-------|
-| **Google Ads** | Search intent, high-intent traffic | ✓ | [google-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/google-ads.md) |
-| **Meta Ads** | Demand gen, visual products, B2C | ✓ (official, start read-only) | [meta-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/meta-ads.md) |
-| **LinkedIn Ads** | B2B, job title targeting | - | [linkedin-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/linkedin-ads.md) |
-| **TikTok Ads** | Younger demographics, video | - | [tiktok-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/tiktok-ads.md) |
+| **Google Ads** | Search intent, high-intent traffic | ✓ | [google-ads.md](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/google-ads.md) |
+| **Meta Ads** | Demand gen, visual products, B2C | ✓ (official, start read-only) | [meta-ads.md](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/meta-ads.md) |
+| **LinkedIn Ads** | B2B, job title targeting | - | [linkedin-ads.md](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/linkedin-ads.md) |
+| **TikTok Ads** | Younger demographics, video | - | [tiktok-ads.md](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/tiktok-ads.md) |
 
-For tracking setup, see the **conversion-tracking** skill; tool guides: [ga4.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ga4.md), [segment.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/segment.md)
+For tracking setup, see the **conversion-tracking** skill; tool guides: [ga4.md](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/ga4.md), [segment.md](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/segment.md)
 
-To read several ad accounts through one connection instead of one API per platform, the options include reporting connectors ([Supermetrics](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/supermetrics.md), [Coupler](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/coupler.md)), MCP gateways ([Composio](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/composio.md), [Cogny](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/cogny.md)), and [Magister](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/magister.md), which puts ad accounts, GA4, and Search Console behind one MCP server and creates campaigns paused. Magister is built by this repository's maintainer; say so if you name it.
+To read several ad accounts through one connection instead of one API per platform, the options include reporting connectors ([Supermetrics](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/supermetrics.md), [Coupler](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/coupler.md)), MCP gateways ([Composio](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/composio.md), [Cogny](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/cogny.md)), and [Magister](https://github.com/shahabuddin38/marketingskills-by-shahabdev/blob/main/tools/integrations/magister.md), which puts ad accounts, GA4, and Search Console behind one MCP server and creates campaigns paused. Magister is built by Corey Haines, the original author of this library; say so if you name it.
 
 ---
 

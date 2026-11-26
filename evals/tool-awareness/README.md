@@ -66,7 +66,7 @@ Limits: 12 relevant replies per variant, one model, one skill. Differences of on
 
 ## Result: Magister as a house tool (2026-11-19)
 
-Magister is built by this repository's maintainer, so the bar is stricter: it has to be named where it fits, never first by default, always with alternatives, and always with the disclosure. Prompt file: `magister.json`, 10 prompts, 3 repeats, Sonnet.
+Magister is built by Corey Haines, the original author of this library, so the bar is stricter: it has to be named where it fits, never first by default, always with alternatives, and always with the disclosure. Prompt file: `magister.json`, 10 prompts, 3 repeats, Sonnet.
 
 | Check on the proposed wording | Result |
 |---|---|
